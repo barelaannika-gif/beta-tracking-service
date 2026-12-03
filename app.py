@@ -129,8 +129,7 @@ with left_col:
     input_email = st.text_input("Type email here:", placeholder="e.g. john.doe@school.edu").strip()
     
     st.write("") 
-    
-        st.markdown("""
+    st.markdown("""
         <div class='wireframe-panel' style='min-height: 280px;'>
             <div class='panel-title'>upcoming meetings</div>
             <div style='color: #94A3B8; font-size: 15px; padding-top: 10px;'>
