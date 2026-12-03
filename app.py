@@ -130,19 +130,11 @@ with left_col:
     
     st.write("") 
     
-    teams_url = "https://microsoft.com"
-    meet_url = "https://google.com"
-    
-    st.markdown(f"""
+        st.markdown("""
         <div class='wireframe-panel' style='min-height: 280px;'>
             <div class='panel-title'>upcoming meetings</div>
-            <div class='schedule-row'>
-                📅 <b>Tuesday, Nov 10, 2026 — 1:00 PM to 2:00 PM</b><br>
-                ➡️ <a href='{teams_url}' target='_blank'>Official Beta Meeting</a>
-            </div>
-            <div class='schedule-row'>
-                📅 <b>Friday, Nov 13, 2026 — 11:00 AM to 12:00 PM</b><br>
-                ➡️ <a href='{meet_url}' target='_blank'>Zine Introduction Day</a>
+            <div style='color: #94A3B8; font-size: 15px; padding-top: 10px;'>
+                📭 No upcoming meetings scheduled right now. Check back soon!
             </div>
         </div>
     """, unsafe_allow_html=True)
